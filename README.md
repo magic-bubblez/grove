@@ -1,3 +1,3 @@
 # grove
 
-![](grove.excalidraw(1).png)
+![grove design] (./grove.excalidraw(1).png) 
